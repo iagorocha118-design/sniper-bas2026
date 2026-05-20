@@ -1,0 +1,7 @@
+{
+  "name": "ebasket-sniper-v30-market-linker",
+  "private": true,
+  "scripts": {
+    "build": "echo ready"
+  }
+}
